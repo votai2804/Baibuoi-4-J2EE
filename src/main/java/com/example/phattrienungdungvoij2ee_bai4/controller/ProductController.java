@@ -13,10 +13,10 @@ import java.util.List;
 @RequestMapping("/api/products")
 @CrossOrigin(origins = "*", maxAge = 3600)
 public class ProductController {
-    
+
     @Autowired
     private ProductService productService;
-    
+
     /**
      * Lấy tất cả sản phẩm
      */
@@ -25,12 +25,12 @@ public class ProductController {
         List<Product> products = productService.getAllProducts();
         return ResponseEntity.ok(products);
     }
-    
+
     /**
      * Lấy sản phẩm theo id
      */
     @GetMapping("/{id}")
-    public ResponseEntity<Product> getProductById(@PathVariable int id) {
+    public ResponseEntity<Product> getProductById(@PathVariable Long id) {
         Product product = productService.getProductById(id);
         if (product != null) {
             return ResponseEntity.ok(product);
@@ -38,7 +38,7 @@ public class ProductController {
             return ResponseEntity.notFound().build();
         }
     }
-    
+
     /**
      * Tìm sản phẩm theo tên
      */
@@ -47,16 +47,16 @@ public class ProductController {
         List<Product> products = productService.getProductsByName(name);
         return ResponseEntity.ok(products);
     }
-    
+
     /**
      * Lấy sản phẩm theo danh mục
      */
     @GetMapping("/category/{categoryId}")
-    public ResponseEntity<List<Product>> getProductsByCategory(@PathVariable int categoryId) {
+    public ResponseEntity<List<Product>> getProductsByCategory(@PathVariable Long categoryId) {
         List<Product> products = productService.getProductsByCategory(categoryId);
         return ResponseEntity.ok(products);
     }
-    
+
     /**
      * Thêm sản phẩm mới
      */
@@ -65,12 +65,12 @@ public class ProductController {
         Product newProduct = productService.createProduct(product);
         return ResponseEntity.status(HttpStatus.CREATED).body(newProduct);
     }
-    
+
     /**
      * Cập nhật sản phẩm
      */
     @PutMapping("/{id}")
-    public ResponseEntity<Product> updateProduct(@PathVariable int id, @Valid @RequestBody Product product) {
+    public ResponseEntity<Product> updateProduct(@PathVariable Long id, @Valid @RequestBody Product product) {
         Product updatedProduct = productService.updateProduct(id, product);
         if (updatedProduct != null) {
             return ResponseEntity.ok(updatedProduct);
@@ -78,12 +78,12 @@ public class ProductController {
             return ResponseEntity.notFound().build();
         }
     }
-    
+
     /**
      * Xóa sản phẩm
      */
     @DeleteMapping("/{id}")
-    public ResponseEntity<Void> deleteProduct(@PathVariable int id) {
+    public ResponseEntity<Void> deleteProduct(@PathVariable Long id) {
         Product product = productService.getProductById(id);
         if (product != null) {
             productService.deleteProduct(id);
