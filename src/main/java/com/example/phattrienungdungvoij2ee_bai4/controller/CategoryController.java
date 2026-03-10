@@ -8,6 +8,7 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.security.access.prepost.PreAuthorize;
 
 @Controller
 @RequestMapping("/categories")
@@ -30,6 +31,7 @@ public class CategoryController {
      * Trang tạo danh mục
      */
     @GetMapping("/create")
+    @PreAuthorize("hasRole('ADMIN')")
     public String showCreateForm(Model model) {
         model.addAttribute("category", new Category());
         model.addAttribute("title", "Thêm danh mục");
@@ -40,6 +42,7 @@ public class CategoryController {
      * Tạo danh mục mới
      */
     @PostMapping("/create")
+    @PreAuthorize("hasRole('ADMIN')")
     public String createCategory(@Valid @ModelAttribute("category") Category category,
             BindingResult result,
             Model model) {
@@ -55,6 +58,7 @@ public class CategoryController {
      * Trang chỉnh sửa danh mục
      */
     @GetMapping("/{id}/edit")
+    @PreAuthorize("hasRole('ADMIN')")
     public String showEditForm(@PathVariable Long id, Model model) {
         Category category = categoryService.getCategoryById(id);
         if (category == null) {
@@ -69,6 +73,7 @@ public class CategoryController {
      * Cập nhật danh mục
      */
     @PostMapping("/{id}/update")
+    @PreAuthorize("hasRole('ADMIN')")
     public String updateCategory(@PathVariable Long id,
             @Valid @ModelAttribute("category") Category category,
             BindingResult result,
@@ -85,6 +90,7 @@ public class CategoryController {
      * Xóa danh mục
      */
     @GetMapping("/{id}/delete")
+    @PreAuthorize("hasRole('ADMIN')")
     public String deleteCategory(@PathVariable Long id) {
         Category category = categoryService.getCategoryById(id);
         if (category != null) {

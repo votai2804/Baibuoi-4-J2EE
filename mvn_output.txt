@@ -1,0 +1,1716 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< com.example:phattrienungdungvoij2ee_bai4 >--------------
+[INFO] Building phattrienungdungvoij2ee_bai4 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-devtools/3.4.3/spring-boot-devtools-3.4.3.pom
+Progress (1): 1.0 kB
+Progress (1): 2.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-devtools/3.4.3/spring-boot-devtools-3.4.3.pom (2.3 kB at 3.0 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.2.3/spring-core-6.2.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.2.3/spring-jcl-6.2.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/orm/hibernate-core/6.6.8.Final/hibernate-core-6.6.8.Final.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-core/10.1.36/tomcat-embed-core-10.1.36.jar
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (1): 0.1/2.6 MB
+Progress (2): 0.1/2.6 MB | 0/2.0 MB
+Progress (2): 0.1/2.6 MB | 0/2.0 MB
+Progress (2): 0.1/2.6 MB | 0/2.0 MB
+Progress (2): 0.1/2.6 MB | 0/2.0 MB
+Progress (2): 0.1/2.6 MB | 0/2.0 MB
+Progress (2): 0.1/2.6 MB | 0/2.0 MB
+Progress (2): 0.1/2.6 MB | 0/2.0 MB
+Progress (2): 0.1/2.6 MB | 0/2.0 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0.9/25 kB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 2.3/25 kB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 3.4/25 kB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 4.7/25 kB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 6.1/25 kB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 7.5/25 kB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 8.8/25 kB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 10/25 kB 
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 12/25 kB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 12/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 12/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 12/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 12/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 12/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 12/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 12/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 12/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 13/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 14/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 14/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 14/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 16/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 17/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 17/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 17/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 18/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 20/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 21/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 23/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 24/25 kB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 25 kB | 0/12 MB   
+                                                     
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.2.3/spring-jcl-6.2.3.jar (25 kB at 14 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-devtools/3.4.3/spring-boot-devtools-3.4.3.jar
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (3): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 0.9/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 2.3/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 3.6/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 5.0/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 6.4/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 7.7/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 8.2/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 9.6/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 11/203 kB 
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 12/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 14/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 14/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 14/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 14/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 14/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 14/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 15/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 16/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 18/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 19/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 21/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 22/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 23/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 25/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 26/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 27/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 29/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 33/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 37/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 41/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 46/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 50/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 54/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 54/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 58/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 63/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 67/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 71/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 75/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 79/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 84/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 88/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 92/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 96/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 98/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 103/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 107/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 111/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 115/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 119/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 124/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 128/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 132/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 136/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 141/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 145/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 149/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 153/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 158/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 162/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 166/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 170/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 174/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 179/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 183/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 187/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 191/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 196/203 kB
+Progress (5): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB | 203 kB    
+                                                                       
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-devtools/3.4.3/spring-boot-devtools-3.4.3.jar (203 kB at 38 kB/s)
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.1/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.1/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.1/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.1/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.2/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.3/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.2/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.3/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.3/12 MB | 0.2/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.2/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.4/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.3/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.3/2.0 MB | 0.4/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.3/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.4/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.5/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.5/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.5/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.5/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.5/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.5/2.0 MB | 0.4/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.5/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.5/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.6/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.6/2.6 MB | 0.7/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.5/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.6/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.4/3.6 MB
+Progress (4): 0.7/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.4/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.4/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.4/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.4/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.7/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.7/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.8/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 0.9/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.8/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.8/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.0/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 0.9/2.0 MB | 0.9/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 0.9/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 0.9/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 0.9/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 0.9/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 0.9/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.5/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.0/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.1/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.1/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.0/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.2/12 MB | 0.6/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.2/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.3/12 MB | 0.7/3.6 MB
+Progress (4): 1.2/2.6 MB | 1.1/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.1/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.1/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.1/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.1/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.1/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.1/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.1/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.1/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.4/12 MB | 0.7/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.4/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.4/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.2/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.3/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.3/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.3/2.6 MB | 1.3/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.3/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.3/2.0 MB | 1.5/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.3/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.3/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.3/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.3/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.3/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.3/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.3/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.8/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.6/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.4/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.5/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.5/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.5/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.5/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.5/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.5/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.5/2.0 MB | 1.7/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 0.9/3.6 MB
+Progress (4): 1.4/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 0.9/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 0.9/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.5/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.8/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.5/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.6/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.0/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.7/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 1.9/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.6/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.1/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.0/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.8/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.7/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 1.9/2.0 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (4): 1.8/2.6 MB | 2.0 MB | 2.1/12 MB | 1.2/3.6 MB    
+                                                          
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.2.3/spring-core-6.2.3.jar (2.0 MB at 16 kB/s)
+Progress (3): 1.8/2.6 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.1/12 MB | 1.2/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.2/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.2/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.2/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.8/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.2/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.3/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 1.9/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.3/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.4/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.0/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.4/12 MB | 1.5/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.5/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.5/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.5/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.5/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.6/12 MB | 1.6/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.1/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.6/12 MB | 1.7/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.6/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.8/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.7/12 MB | 1.9/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.2/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 1.9/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.8/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.0/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.3/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.1/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 2.9/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.4/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.0/12 MB | 2.2/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.0/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.3/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.4/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.4/3.6 MB
+Progress (3): 2.5/2.6 MB | 3.1/12 MB | 2.4/3.6 MB
+Progress (3): 2.6/2.6 MB | 3.1/12 MB | 2.4/3.6 MB
+Progress (3): 2.6/2.6 MB | 3.2/12 MB | 2.4/3.6 MB
+Progress (3): 2.6/2.6 MB | 3.2/12 MB | 2.4/3.6 MB
+Progress (3): 2.6/2.6 MB | 3.2/12 MB | 2.4/3.6 MB
+Progress (3): 2.6/2.6 MB | 3.2/12 MB | 2.4/3.6 MB
+Progress (3): 2.6/2.6 MB | 3.2/12 MB | 2.4/3.6 MB
+Progress (3): 2.6 MB | 3.2/12 MB | 2.4/3.6 MB    
+                                             
+Downloaded from central: https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar (2.6 MB at 13 kB/s)
+Progress (2): 3.2/12 MB | 2.4/3.6 MB
+Progress (2): 3.2/12 MB | 2.4/3.6 MB
+Progress (2): 3.2/12 MB | 2.4/3.6 MB
+Progress (2): 3.2/12 MB | 2.4/3.6 MB
+Progress (2): 3.2/12 MB | 2.4/3.6 MB
+Progress (2): 3.2/12 MB | 2.5/3.6 MB
+Progress (2): 3.2/12 MB | 2.5/3.6 MB
+Progress (2): 3.2/12 MB | 2.5/3.6 MB
+Progress (2): 3.2/12 MB | 2.5/3.6 MB
+Progress (2): 3.2/12 MB | 2.5/3.6 MB
+Progress (2): 3.3/12 MB | 2.5/3.6 MB
+Progress (2): 3.3/12 MB | 2.5/3.6 MB
+Progress (2): 3.3/12 MB | 2.5/3.6 MB
+Progress (2): 3.3/12 MB | 2.5/3.6 MB
+Progress (2): 3.3/12 MB | 2.5/3.6 MB
+Progress (2): 3.3/12 MB | 2.5/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.3/12 MB | 2.6/3.6 MB
+Progress (2): 3.4/12 MB | 2.6/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.7/3.6 MB
+Progress (2): 3.4/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.8/3.6 MB
+Progress (2): 3.5/12 MB | 2.9/3.6 MB
+Progress (2): 3.5/12 MB | 2.9/3.6 MB
+Progress (2): 3.5/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 2.9/3.6 MB
+Progress (2): 3.6/12 MB | 3.0/3.6 MB
+Progress (2): 3.6/12 MB | 3.0/3.6 MB
+Progress (2): 3.6/12 MB | 3.0/3.6 MB
+Progress (2): 3.6/12 MB | 3.0/3.6 MB
+Progress (2): 3.7/12 MB | 3.0/3.6 MB
+Progress (2): 3.7/12 MB | 3.0/3.6 MB
+Progress (2): 3.7/12 MB | 3.0/3.6 MB
+Progress (2): 3.7/12 MB | 3.0/3.6 MB
+Progress (2): 3.7/12 MB | 3.0/3.6 MB
+Progress (2): 3.7/12 MB | 3.0/3.6 MB
+Progress (2): 3.7/12 MB | 3.1/3.6 MB
+Progress (2): 3.7/12 MB | 3.1/3.6 MB
+Progress (2): 3.7/12 MB | 3.1/3.6 MB
+Progress (2): 3.7/12 MB | 3.1/3.6 MB
+Progress (2): 3.7/12 MB | 3.1/3.6 MB
+Progress (2): 3.7/12 MB | 3.1/3.6 MB
+Progress (2): 3.7/12 MB | 3.1/3.6 MB
+Progress (2): 3.8/12 MB | 3.1/3.6 MB
+Progress (2): 3.8/12 MB | 3.1/3.6 MB
+Progress (2): 3.8/12 MB | 3.1/3.6 MB
+Progress (2): 3.8/12 MB | 3.1/3.6 MB
+Progress (2): 3.8/12 MB | 3.1/3.6 MB
+Progress (2): 3.8/12 MB | 3.1/3.6 MB
+Progress (2): 3.8/12 MB | 3.2/3.6 MB
+Progress (2): 3.8/12 MB | 3.2/3.6 MB
+Progress (2): 3.8/12 MB | 3.2/3.6 MB
+Progress (2): 3.8/12 MB | 3.2/3.6 MB
+Progress (2): 3.8/12 MB | 3.2/3.6 MB
+Progress (2): 3.8/12 MB | 3.2/3.6 MB
+Progress (2): 3.8/12 MB | 3.2/3.6 MB
+Progress (2): 3.8/12 MB | 3.2/3.6 MB
+Progress (2): 3.9/12 MB | 3.2/3.6 MB
+Progress (2): 3.9/12 MB | 3.2/3.6 MB
+Progress (2): 3.9/12 MB | 3.2/3.6 MB
+Progress (2): 3.9/12 MB | 3.2/3.6 MB
+Progress (2): 3.9/12 MB | 3.3/3.6 MB
+Progress (2): 3.9/12 MB | 3.3/3.6 MB
+Progress (2): 3.9/12 MB | 3.3/3.6 MB
+Progress (2): 3.9/12 MB | 3.3/3.6 MB
+Progress (2): 3.9/12 MB | 3.3/3.6 MB
+Progress (2): 3.9/12 MB | 3.3/3.6 MB
+Progress (2): 3.9/12 MB | 3.3/3.6 MB
+Progress (2): 3.9/12 MB | 3.3/3.6 MB
+Progress (2): 4.0/12 MB | 3.3/3.6 MB
+Progress (2): 4.0/12 MB | 3.3/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.4/3.6 MB
+Progress (2): 4.0/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.5/3.6 MB
+Progress (2): 4.1/12 MB | 3.6/3.6 MB
+Progress (2): 4.2/12 MB | 3.6/3.6 MB
+Progress (2): 4.2/12 MB | 3.6/3.6 MB
+Progress (2): 4.2/12 MB | 3.6/3.6 MB
+Progress (2): 4.2/12 MB | 3.6/3.6 MB
+Progress (2): 4.2/12 MB | 3.6/3.6 MB
+Progress (2): 4.2/12 MB | 3.6/3.6 MB
+Progress (2): 4.2/12 MB | 3.6 MB    
+                                
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-core/10.1.36/tomcat-embed-core-10.1.36.jar (3.6 MB at 14 kB/s)
+Progress (1): 4.2/12 MB
+Progress (1): 4.2/12 MB
+Progress (1): 4.2/12 MB
+Progress (1): 4.3/12 MB
+Progress (1): 4.3/12 MB
+Progress (1): 4.3/12 MB
+Progress (1): 4.3/12 MB
+Progress (1): 4.3/12 MB
+Progress (1): 4.3/12 MB
+Progress (1): 4.3/12 MB
+Progress (1): 4.4/12 MB
+Progress (1): 4.4/12 MB
+Progress (1): 4.4/12 MB
+Progress (1): 4.4/12 MB
+Progress (1): 4.4/12 MB
+Progress (1): 4.4/12 MB
+Progress (1): 4.5/12 MB
+Progress (1): 4.5/12 MB
+Progress (1): 4.5/12 MB
+Progress (1): 4.5/12 MB
+Progress (1): 4.5/12 MB
+Progress (1): 4.5/12 MB
+Progress (1): 4.6/12 MB
+Progress (1): 4.6/12 MB
+Progress (1): 4.6/12 MB
+Progress (1): 4.6/12 MB
+Progress (1): 4.6/12 MB
+Progress (1): 4.6/12 MB
+Progress (1): 4.7/12 MB
+Progress (1): 4.7/12 MB
+Progress (1): 4.7/12 MB
+Progress (1): 4.7/12 MB
+Progress (1): 4.7/12 MB
+Progress (1): 4.7/12 MB
+Progress (1): 4.8/12 MB
+Progress (1): 4.8/12 MB
+Progress (1): 4.8/12 MB
+Progress (1): 4.8/12 MB
+Progress (1): 4.8/12 MB
+Progress (1): 4.8/12 MB
+Progress (1): 4.9/12 MB
+Progress (1): 4.9/12 MB
+Progress (1): 4.9/12 MB
+Progress (1): 4.9/12 MB
+Progress (1): 4.9/12 MB
+Progress (1): 4.9/12 MB
+Progress (1): 5.0/12 MB
+Progress (1): 5.0/12 MB
+Progress (1): 5.0/12 MB
+Progress (1): 5.0/12 MB
+Progress (1): 5.0/12 MB
+Progress (1): 5.0/12 MB
+Progress (1): 5.1/12 MB
+Progress (1): 5.1/12 MB
+Progress (1): 5.1/12 MB
+Progress (1): 5.1/12 MB
+Progress (1): 5.1/12 MB
+Progress (1): 5.1/12 MB
+Progress (1): 5.2/12 MB
+Progress (1): 5.2/12 MB
+Progress (1): 5.2/12 MB
+Progress (1): 5.2/12 MB
+Progress (1): 5.2/12 MB
+Progress (1): 5.2/12 MB
+Progress (1): 5.2/12 MB
+Progress (1): 5.3/12 MB
+Progress (1): 5.3/12 MB
+Progress (1): 5.3/12 MB
+Progress (1): 5.3/12 MB
+Progress (1): 5.3/12 MB
+Progress (1): 5.3/12 MB
+Progress (1): 5.4/12 MB
+Progress (1): 5.4/12 MB
+Progress (1): 5.4/12 MB
+Progress (1): 5.4/12 MB
+Progress (1): 5.4/12 MB
+Progress (1): 5.4/12 MB
+Progress (1): 5.5/12 MB
+Progress (1): 5.5/12 MB
+Progress (1): 5.5/12 MB
+Progress (1): 5.5/12 MB
+Progress (1): 5.5/12 MB
+Progress (1): 5.5/12 MB
+Progress (1): 5.6/12 MB
+Progress (1): 5.6/12 MB
+Progress (1): 5.6/12 MB
+Progress (1): 5.6/12 MB
+Progress (1): 5.6/12 MB
+Progress (1): 5.6/12 MB
+Progress (1): 5.7/12 MB
+Progress (1): 5.7/12 MB
+Progress (1): 5.7/12 MB
+Progress (1): 5.7/12 MB
+Progress (1): 5.7/12 MB
+Progress (1): 5.7/12 MB
+Progress (1): 5.8/12 MB
+Progress (1): 5.8/12 MB
+Progress (1): 5.8/12 MB
+Progress (1): 5.8/12 MB
+Progress (1): 5.8/12 MB
+Progress (1): 5.8/12 MB
+Progress (1): 5.9/12 MB
+Progress (1): 5.9/12 MB
+Progress (1): 5.9/12 MB
+Progress (1): 5.9/12 MB
+Progress (1): 5.9/12 MB
+Progress (1): 5.9/12 MB
+Progress (1): 6.0/12 MB
+Progress (1): 6.0/12 MB
+Progress (1): 6.0/12 MB
+Progress (1): 6.0/12 MB
+Progress (1): 6.0/12 MB
+Progress (1): 6.0/12 MB
+Progress (1): 6.1/12 MB
+Progress (1): 6.1/12 MB
+Progress (1): 6.1/12 MB
+Progress (1): 6.1/12 MB
+Progress (1): 6.1/12 MB
+Progress (1): 6.1/12 MB
+Progress (1): 6.2/12 MB
+Progress (1): 6.2/12 MB
+Progress (1): 6.2/12 MB
+Progress (1): 6.2/12 MB
+Progress (1): 6.2/12 MB
+Progress (1): 6.2/12 MB
+Progress (1): 6.2/12 MB
+Progress (1): 6.3/12 MB
+Progress (1): 6.3/12 MB
+Progress (1): 6.3/12 MB
+Progress (1): 6.3/12 MB
+Progress (1): 6.3/12 MB
+Progress (1): 6.3/12 MB
+Progress (1): 6.4/12 MB
+Progress (1): 6.4/12 MB
+Progress (1): 6.4/12 MB
+Progress (1): 6.4/12 MB
+Progress (1): 6.4/12 MB
+Progress (1): 6.4/12 MB
+Progress (1): 6.5/12 MB
+Progress (1): 6.5/12 MB
+Progress (1): 6.5/12 MB
+Progress (1): 6.5/12 MB
+Progress (1): 6.5/12 MB
+Progress (1): 6.5/12 MB
+Progress (1): 6.6/12 MB
+Progress (1): 6.6/12 MB
+Progress (1): 6.6/12 MB
+Progress (1): 6.6/12 MB
+Progress (1): 6.6/12 MB
+Progress (1): 6.6/12 MB
+Progress (1): 6.7/12 MB
+Progress (1): 6.7/12 MB
+Progress (1): 6.7/12 MB
+Progress (1): 6.7/12 MB
+Progress (1): 6.7/12 MB
+Progress (1): 6.7/12 MB
+Progress (1): 6.8/12 MB
+Progress (1): 6.8/12 MB
+Progress (1): 6.8/12 MB
+Progress (1): 6.8/12 MB
+Progress (1): 6.8/12 MB
+Progress (1): 6.8/12 MB
+Progress (1): 6.9/12 MB
+Progress (1): 6.9/12 MB
+Progress (1): 6.9/12 MB
+Progress (1): 6.9/12 MB
+Progress (1): 6.9/12 MB
+Progress (1): 6.9/12 MB
+Progress (1): 7.0/12 MB
+Progress (1): 7.0/12 MB
+Progress (1): 7.0/12 MB
+Progress (1): 7.0/12 MB
+Progress (1): 7.0/12 MB
+Progress (1): 7.0/12 MB
+Progress (1): 7.1/12 MB
+Progress (1): 7.1/12 MB
+Progress (1): 7.1/12 MB
+Progress (1): 7.1/12 MB
+Progress (1): 7.1/12 MB
+Progress (1): 7.1/12 MB
+Progress (1): 7.2/12 MB
+Progress (1): 7.2/12 MB
+Progress (1): 7.2/12 MB
+Progress (1): 7.2/12 MB
+Progress (1): 7.2/12 MB
+Progress (1): 7.2/12 MB
+Progress (1): 7.2/12 MB
+Progress (1): 7.3/12 MB
+Progress (1): 7.3/12 MB
+Progress (1): 7.3/12 MB
+Progress (1): 7.3/12 MB
+Progress (1): 7.3/12 MB
+Progress (1): 7.3/12 MB
+Progress (1): 7.4/12 MB
+Progress (1): 7.4/12 MB
+Progress (1): 7.4/12 MB
+Progress (1): 7.4/12 MB
+Progress (1): 7.4/12 MB
+Progress (1): 7.4/12 MB
+Progress (1): 7.5/12 MB
+Progress (1): 7.5/12 MB
+Progress (1): 7.5/12 MB
+Progress (1): 7.5/12 MB
+Progress (1): 7.5/12 MB
+Progress (1): 7.5/12 MB
+Progress (1): 7.6/12 MB
+Progress (1): 7.6/12 MB
+Progress (1): 7.6/12 MB
+Progress (1): 7.6/12 MB
+Progress (1): 7.6/12 MB
+Progress (1): 7.6/12 MB
+Progress (1): 7.7/12 MB
+Progress (1): 7.7/12 MB
+Progress (1): 7.7/12 MB
+Progress (1): 7.7/12 MB
+Progress (1): 7.7/12 MB
+Progress (1): 7.7/12 MB
+Progress (1): 7.8/12 MB
+Progress (1): 7.8/12 MB
+Progress (1): 7.8/12 MB
+Progress (1): 7.8/12 MB
+Progress (1): 7.8/12 MB
+Progress (1): 7.8/12 MB
+Progress (1): 7.9/12 MB
+Progress (1): 7.9/12 MB
+Progress (1): 7.9/12 MB
+Progress (1): 7.9/12 MB
+Progress (1): 7.9/12 MB
+Progress (1): 7.9/12 MB
+Progress (1): 8.0/12 MB
+Progress (1): 8.0/12 MB
+Progress (1): 8.0/12 MB
+Progress (1): 8.0/12 MB
+Progress (1): 8.0/12 MB
+Progress (1): 8.0/12 MB
+Progress (1): 8.1/12 MB
+Progress (1): 8.1/12 MB
+Progress (1): 8.1/12 MB
+Progress (1): 8.1/12 MB
+Progress (1): 8.1/12 MB
+Progress (1): 8.1/12 MB
+Progress (1): 8.1/12 MB
+Progress (1): 8.2/12 MB
+Progress (1): 8.2/12 MB
+Progress (1): 8.2/12 MB
+Progress (1): 8.2/12 MB
+Progress (1): 8.2/12 MB
+Progress (1): 8.2/12 MB
+Progress (1): 8.3/12 MB
+Progress (1): 8.3/12 MB
+Progress (1): 8.3/12 MB
+Progress (1): 8.3/12 MB
+Progress (1): 8.3/12 MB
+Progress (1): 8.3/12 MB
+Progress (1): 8.4/12 MB
+Progress (1): 8.4/12 MB
+Progress (1): 8.4/12 MB
+Progress (1): 8.4/12 MB
+Progress (1): 8.4/12 MB
+Progress (1): 8.4/12 MB
+Progress (1): 8.5/12 MB
+Progress (1): 8.5/12 MB
+Progress (1): 8.5/12 MB
+Progress (1): 8.5/12 MB
+Progress (1): 8.5/12 MB
+Progress (1): 8.5/12 MB
+Progress (1): 8.6/12 MB
+Progress (1): 8.6/12 MB
+Progress (1): 8.6/12 MB
+Progress (1): 8.6/12 MB
+Progress (1): 8.6/12 MB
+Progress (1): 8.6/12 MB
+Progress (1): 8.7/12 MB
+Progress (1): 8.7/12 MB
+Progress (1): 8.7/12 MB
+Progress (1): 8.7/12 MB
+Progress (1): 8.7/12 MB
+Progress (1): 8.7/12 MB
+Progress (1): 8.8/12 MB
+Progress (1): 8.8/12 MB
+Progress (1): 8.8/12 MB
+Progress (1): 8.8/12 MB
+Progress (1): 8.8/12 MB
+Progress (1): 8.8/12 MB
+Progress (1): 8.9/12 MB
+Progress (1): 8.9/12 MB
+Progress (1): 8.9/12 MB
+Progress (1): 8.9/12 MB
+Progress (1): 8.9/12 MB
+Progress (1): 8.9/12 MB
+Progress (1): 9.0/12 MB
+Progress (1): 9.0/12 MB
+Progress (1): 9.0/12 MB
+Progress (1): 9.0/12 MB
+Progress (1): 9.0/12 MB
+Progress (1): 9.0/12 MB
+Progress (1): 9.0/12 MB
+Progress (1): 9.1/12 MB
+Progress (1): 9.1/12 MB
+Progress (1): 9.1/12 MB
+Progress (1): 9.1/12 MB
+Progress (1): 9.1/12 MB
+Progress (1): 9.1/12 MB
+Progress (1): 9.2/12 MB
+Progress (1): 9.2/12 MB
+Progress (1): 9.2/12 MB
+Progress (1): 9.2/12 MB
+Progress (1): 9.2/12 MB
+Progress (1): 9.2/12 MB
+Progress (1): 9.3/12 MB
+Progress (1): 9.3/12 MB
+Progress (1): 9.3/12 MB
+Progress (1): 9.3/12 MB
+Progress (1): 9.3/12 MB
+Progress (1): 9.3/12 MB
+Progress (1): 9.4/12 MB
+Progress (1): 9.4/12 MB
+Progress (1): 9.4/12 MB
+Progress (1): 9.4/12 MB
+Progress (1): 9.4/12 MB
+Progress (1): 9.4/12 MB
+Progress (1): 9.4/12 MB
+Progress (1): 9.5/12 MB
+Progress (1): 9.5/12 MB
+Progress (1): 9.5/12 MB
+Progress (1): 9.5/12 MB
+Progress (1): 9.5/12 MB
+Progress (1): 9.5/12 MB
+Progress (1): 9.6/12 MB
+Progress (1): 9.6/12 MB
+Progress (1): 9.6/12 MB
+Progress (1): 9.6/12 MB
+Progress (1): 9.6/12 MB
+Progress (1): 9.6/12 MB
+Progress (1): 9.7/12 MB
+Progress (1): 9.7/12 MB
+Progress (1): 9.7/12 MB
+Progress (1): 9.7/12 MB
+Progress (1): 9.7/12 MB
+Progress (1): 9.7/12 MB
+Progress (1): 9.8/12 MB
+Progress (1): 9.8/12 MB
+Progress (1): 9.8/12 MB
+Progress (1): 9.8/12 MB
+Progress (1): 9.8/12 MB
+Progress (1): 9.8/12 MB
+Progress (1): 9.9/12 MB
+Progress (1): 9.9/12 MB
+Progress (1): 9.9/12 MB
+Progress (1): 9.9/12 MB
+Progress (1): 9.9/12 MB
+Progress (1): 9.9/12 MB
+Progress (1): 10.0/12 MB
+Progress (1): 10.0/12 MB
+Progress (1): 10.0/12 MB
+Progress (1): 10/12 MB  
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 10/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 11/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12/12 MB
+Progress (1): 12 MB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/orm/hibernate-core/6.6.8.Final/hibernate-core-6.6.8.Final.jar (12 MB at 29 kB/s)
+[INFO] 
+[INFO] --- dependency:3.8.1:resolve (default-cli) @ phattrienungdungvoij2ee_bai4 ---
+[INFO] 
+[INFO] The following files have been resolved:
+[INFO]    org.springframework.boot:spring-boot-starter-web:jar:3.4.3:compile -- module spring.boot.starter.web [auto]
+[INFO]    org.springframework.boot:spring-boot-starter:jar:3.4.3:compile -- module spring.boot.starter [auto]
+[INFO]    org.springframework.boot:spring-boot-starter-logging:jar:3.4.3:compile -- module spring.boot.starter.logging [auto]
+[INFO]    ch.qos.logback:logback-classic:jar:1.5.16:compile -- module ch.qos.logback.classic
+[INFO]    ch.qos.logback:logback-core:jar:1.5.16:compile -- module ch.qos.logback.core
+[INFO]    org.apache.logging.log4j:log4j-to-slf4j:jar:2.24.3:compile -- module org.apache.logging.log4j.to.slf4j
+[INFO]    org.apache.logging.log4j:log4j-api:jar:2.24.3:compile -- module org.apache.logging.log4j
+[INFO]    org.slf4j:jul-to-slf4j:jar:2.0.16:compile -- module jul.to.slf4j
+[INFO]    org.springframework:spring-core:jar:6.2.3:compile -- module spring.core [auto]
+[INFO]    org.springframework:spring-jcl:jar:6.2.3:compile -- module spring.jcl [auto]
+[INFO]    org.yaml:snakeyaml:jar:2.3:compile -- module org.yaml.snakeyaml
+[INFO]    org.springframework.boot:spring-boot-starter-json:jar:3.4.3:compile -- module spring.boot.starter.json [auto]
+[INFO]    com.fasterxml.jackson.core:jackson-databind:jar:2.18.2:compile -- module com.fasterxml.jackson.databind
+[INFO]    com.fasterxml.jackson.core:jackson-annotations:jar:2.18.2:compile -- module com.fasterxml.jackson.annotation
+[INFO]    com.fasterxml.jackson.core:jackson-core:jar:2.18.2:compile -- module com.fasterxml.jackson.core
+[INFO]    com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.18.2:compile -- module com.fasterxml.jackson.datatype.jdk8
+[INFO]    com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.18.2:compile -- module com.fasterxml.jackson.datatype.jsr310
+[INFO]    com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.18.2:compile -- module com.fasterxml.jackson.module.paramnames
+[INFO]    org.springframework:spring-web:jar:6.2.3:compile -- module spring.web [auto]
+[INFO]    org.springframework:spring-beans:jar:6.2.3:compile -- module spring.beans [auto]
+[INFO]    io.micrometer:micrometer-observation:jar:1.14.4:compile -- module micrometer.observation [auto]
+[INFO]    io.micrometer:micrometer-commons:jar:1.14.4:compile -- module micrometer.commons [auto]
+[INFO]    org.springframework:spring-webmvc:jar:6.2.3:compile -- module spring.webmvc [auto]
+[INFO]    org.springframework:spring-context:jar:6.2.3:compile -- module spring.context [auto]
+[INFO]    org.springframework:spring-expression:jar:6.2.3:compile -- module spring.expression [auto]
+[INFO]    org.springframework.boot:spring-boot-starter-thymeleaf:jar:3.4.3:compile -- module spring.boot.starter.thymeleaf [auto]
+[INFO]    org.thymeleaf:thymeleaf-spring6:jar:3.1.3.RELEASE:compile -- module thymeleaf.spring6 [auto]
+[INFO]    org.thymeleaf:thymeleaf:jar:3.1.3.RELEASE:compile -- module thymeleaf [auto]
+[INFO]    org.attoparser:attoparser:jar:2.0.7.RELEASE:compile -- module attoparser [auto]
+[INFO]    org.unbescape:unbescape:jar:1.1.6.RELEASE:compile -- module unbescape [auto]
+[INFO]    org.slf4j:slf4j-api:jar:2.0.16:compile -- module org.slf4j
+[INFO]    org.springframework.boot:spring-boot-starter-security:jar:3.4.3:compile -- module spring.boot.starter.security [auto]
+[INFO]    org.springframework:spring-aop:jar:6.2.3:compile -- module spring.aop [auto]
+[INFO]    org.springframework.security:spring-security-config:jar:6.4.3:compile -- module spring.security.config [auto]
+[INFO]    org.springframework.security:spring-security-core:jar:6.4.3:compile -- module spring.security.core [auto]
+[INFO]    org.springframework.security:spring-security-crypto:jar:6.4.3:compile -- module spring.security.crypto [auto]
+[INFO]    org.springframework.security:spring-security-web:jar:6.4.3:compile -- module spring.security.web [auto]
+[INFO]    org.springframework.boot:spring-boot-starter-validation:jar:3.4.3:compile -- module spring.boot.starter.validation [auto]
+[INFO]    org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.36:compile -- module org.apache.tomcat.embed.el
+[INFO]    org.hibernate.validator:hibernate-validator:jar:8.0.2.Final:compile -- module org.hibernate.validator [auto]
+[INFO]    jakarta.validation:jakarta.validation-api:jar:3.0.2:compile -- module jakarta.validation
+[INFO]    org.jboss.logging:jboss-logging:jar:3.6.1.Final:compile -- module org.jboss.logging
+[INFO]    com.fasterxml:classmate:jar:1.7.0:compile -- module com.fasterxml.classmate
+[INFO]    org.springframework.boot:spring-boot-starter-data-jpa:jar:3.4.3:compile -- module spring.boot.starter.data.jpa [auto]
+[INFO]    org.springframework.boot:spring-boot-starter-jdbc:jar:3.4.3:compile -- module spring.boot.starter.jdbc [auto]
+[INFO]    com.zaxxer:HikariCP:jar:5.1.0:compile -- module com.zaxxer.hikari
+[INFO]    org.springframework:spring-jdbc:jar:6.2.3:compile -- module spring.jdbc [auto]
+[INFO]    org.hibernate.orm:hibernate-core:jar:6.6.8.Final:compile -- module org.hibernate.orm.core [auto]
+[INFO]    jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile -- module jakarta.persistence
+[INFO]    jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile -- module jakarta.transaction
+[INFO]    org.hibernate.common:hibernate-commons-annotations:jar:7.0.3.Final:runtime -- module org.hibernate.commons.annotations
+[INFO]    io.smallrye:jandex:jar:3.2.0:runtime -- module org.jboss.jandex [auto]
+[INFO]    net.bytebuddy:byte-buddy:jar:1.15.11:runtime -- module net.bytebuddy
+[INFO]    jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.2:runtime -- module jakarta.xml.bind
+[INFO]    jakarta.activation:jakarta.activation-api:jar:2.1.3:runtime -- module jakarta.activation
+[INFO]    org.glassfish.jaxb:jaxb-runtime:jar:4.0.5:runtime -- module org.glassfish.jaxb.runtime
+[INFO]    org.glassfish.jaxb:jaxb-core:jar:4.0.5:runtime -- module org.glassfish.jaxb.core
+[INFO]    org.eclipse.angus:angus-activation:jar:2.0.2:runtime -- module org.eclipse.angus.activation
+[INFO]    org.glassfish.jaxb:txw2:jar:4.0.5:runtime -- module com.sun.xml.txw2
+[INFO]    com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime -- module com.sun.istack.runtime
+[INFO]    jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime -- module jakarta.inject
+[INFO]    org.antlr:antlr4-runtime:jar:4.13.0:compile -- module org.antlr.antlr4.runtime [auto]
+[INFO]    org.springframework.data:spring-data-jpa:jar:3.4.3:compile -- module spring.data.jpa [auto]
+[INFO]    org.springframework.data:spring-data-commons:jar:3.4.3:compile -- module spring.data.commons [auto]
+[INFO]    org.springframework:spring-orm:jar:6.2.3:compile -- module spring.orm [auto]
+[INFO]    org.springframework:spring-tx:jar:6.2.3:compile -- module spring.tx [auto]
+[INFO]    org.springframework:spring-aspects:jar:6.2.3:compile -- module spring.aspects [auto]
+[INFO]    org.aspectj:aspectjweaver:jar:1.9.22.1:compile -- module org.aspectj.weaver [auto]
+[INFO]    com.mysql:mysql-connector-j:jar:9.1.0:runtime -- module mysql.connector.j (auto)
+[INFO]    org.projectlombok:lombok:jar:1.18.36:compile (optional) -- module lombok
+[INFO]    org.springframework.boot:spring-boot-starter-tomcat:jar:3.4.3:provided -- module spring.boot.starter.tomcat [auto]
+[INFO]    jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile -- module jakarta.annotation
+[INFO]    org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.36:provided -- module org.apache.tomcat.embed.core
+[INFO]    org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.36:provided -- module org.apache.tomcat.embed.websocket
+[INFO]    org.springframework.boot:spring-boot-devtools:jar:3.4.3:runtime (optional) -- module spring.boot.devtools [auto]
+[INFO]    org.springframework.boot:spring-boot:jar:3.4.3:compile -- module spring.boot [auto]
+[INFO]    org.springframework.boot:spring-boot-autoconfigure:jar:3.4.3:compile -- module spring.boot.autoconfigure [auto]
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  07:02 min
+[INFO] Finished at: 2026-03-10T08:56:45+07:00
+[INFO] ------------------------------------------------------------------------

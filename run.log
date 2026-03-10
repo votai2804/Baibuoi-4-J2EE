@@ -1,0 +1,186 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< com.example:phattrienungdungvoij2ee_bai4 >--------------
+[INFO] Building phattrienungdungvoij2ee_bai4 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.3:run (default-cli) > test-compile @ phattrienungdungvoij2ee_bai4 >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ phattrienungdungvoij2ee_bai4 ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 5 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ phattrienungdungvoij2ee_bai4 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 22 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ phattrienungdungvoij2ee_bai4 ---
+[INFO] skip non existing resourceDirectory D:\j2ee-baitap\phattrienungdungvoij2ee_bai4\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ phattrienungdungvoij2ee_bai4 ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.4.3:run (default-cli) < test-compile @ phattrienungdungvoij2ee_bai4 <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.3:run (default-cli) @ phattrienungdungvoij2ee_bai4 ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.3)
+
+2026-03-10T10:29:50.946+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] p.Phattrienungdungvoij2eeBai4Application : Starting Phattrienungdungvoij2eeBai4Application using Java 22.0.2 with PID 44912 (D:\j2ee-baitap\phattrienungdungvoij2ee_bai4\target\classes started by TAN TAI in D:\j2ee-baitap\phattrienungdungvoij2ee_bai4)
+2026-03-10T10:29:50.948+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] p.Phattrienungdungvoij2eeBai4Application : No active profile set, falling back to 1 default profile: "default"
+2026-03-10T10:29:51.372+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-10T10:29:51.422+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 44 ms. Found 4 JPA repository interfaces.
+2026-03-10T10:29:51.781+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-10T10:29:51.791+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-10T10:29:51.792+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2026-03-10T10:29:51.830+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-10T10:29:51.831+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 860 ms
+2026-03-10T10:29:51.937+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-10T10:29:51.963+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.8.Final
+2026-03-10T10:29:51.984+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-10T10:29:52.145+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-10T10:29:52.162+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-10T10:29:52.268+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6f2d3391
+2026-03-10T10:29:52.269+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-10T10:29:52.306+07:00  WARN 44912 --- [phattrienungdungvoij2ee_bai4] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-10T10:29:52.315+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.30
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-10T10:29:52.918+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    create table account (
+        id bigint not null auto_increment,
+        login_name varchar(255) not null,
+        password varchar(255) not null,
+        primary key (id)
+    ) engine=InnoDB
+Hibernate: 
+    create table account_roles (
+        account_id bigint not null,
+        role_id bigint not null,
+        primary key (account_id, role_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table roles (
+        id bigint not null auto_increment,
+        name varchar(255) not null,
+        primary key (id)
+    ) engine=InnoDB
+Hibernate: 
+    alter table account 
+       drop index UKs00mhdt1w0b4bc900jk5is3wp
+Hibernate: 
+    alter table account 
+       add constraint UKs00mhdt1w0b4bc900jk5is3wp unique (login_name)
+Hibernate: 
+    alter table roles 
+       drop index UKofx66keruapi6vyqpv6f2or37
+Hibernate: 
+    alter table roles 
+       add constraint UKofx66keruapi6vyqpv6f2or37 unique (name)
+Hibernate: 
+    alter table account_roles 
+       add constraint FK6r8nxkn3hctohyllteivfr5hy 
+       foreign key (role_id) 
+       references roles (id)
+Hibernate: 
+    alter table account_roles 
+       add constraint FKtp61eta5i06bug3w1qr6286uf 
+       foreign key (account_id) 
+       references account (id)
+2026-03-10T10:29:53.487+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-10T10:29:53.720+07:00  WARN 44912 --- [phattrienungdungvoij2ee_bai4] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-10T10:29:53.734+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-03-10T10:29:54.069+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-03-10T10:29:54.073+07:00  INFO 44912 --- [phattrienungdungvoij2ee_bai4] [           main] p.Phattrienungdungvoij2eeBai4Application : Started Phattrienungdungvoij2eeBai4Application in 3.423 seconds (process running for 3.64)
+Hibernate: 
+    select
+        r1_0.id,
+        r1_0.name 
+    from
+        roles r1_0 
+    where
+        r1_0.name=?
+Hibernate: 
+    insert 
+    into
+        roles
+        (name) 
+    values
+        (?)
+Hibernate: 
+    select
+        r1_0.id,
+        r1_0.name 
+    from
+        roles r1_0 
+    where
+        r1_0.name=?
+Hibernate: 
+    insert 
+    into
+        roles
+        (name) 
+    values
+        (?)
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.login_name,
+        a1_0.password 
+    from
+        account a1_0 
+    where
+        a1_0.login_name=?
+Hibernate: 
+    insert 
+    into
+        account
+        (login_name, password) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        account_roles
+        (account_id, role_id) 
+    values
+        (?, ?)
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.login_name,
+        a1_0.password 
+    from
+        account a1_0 
+    where
+        a1_0.login_name=?
+Hibernate: 
+    insert 
+    into
+        account
+        (login_name, password) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        account_roles
+        (account_id, role_id) 
+    values
+        (?, ?)

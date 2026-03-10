@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org" lang="vi">
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security" lang="vi">
 
 <head>
     <meta charset="UTF-8">
@@ -114,7 +114,7 @@
                     <li class="nav-item">
                         <a class="nav-link" href="/categories">Danh mục</a>
                     </li>
-                    <li class="nav-item">
+                    <li class="nav-item" sec:authorize="hasRole('ADMIN')">
                         <a class="nav-link" href="/products/create">Thêm sản phẩm</a>
                     </li>
                 </ul>
@@ -151,7 +151,7 @@
                         </button>
                     </form>
                 </div>
-                <div class="col-md-6 text-end">
+                <div class="col-md-6 text-end" sec:authorize="hasRole('ADMIN')">
                     <a href="/products/create" class="btn btn-success">
                         <i class="bi bi-plus-circle"></i> Thêm sản phẩm
                     </a>
@@ -169,7 +169,7 @@
                                 <th>Hình ảnh</th>
                                 <th>Giá</th>
                                 <th>Danh mục</th>
-                                <th>Hành động</th>
+                                <th sec:authorize="hasRole('ADMIN')">Hành động</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -189,7 +189,7 @@
                                 <td th:text="${#numbers.formatDecimal(product.price, 0, 'COMMA', 0, 'POINT')} + ' đ'">
                                 </td>
                                 <td th:text="${product.category != null ? product.category.name : 'N/A'}"></td>
-                                <td>
+                                <td sec:authorize="hasRole('ADMIN')">
                                     <a th:href="'/products/' + ${product.id} + '/edit'" class="btn btn-sm btn-warning">
                                         <i class="bi bi-pencil"></i> Sửa
                                     </a>

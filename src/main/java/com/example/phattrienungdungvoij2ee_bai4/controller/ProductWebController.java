@@ -10,6 +10,7 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.security.access.prepost.PreAuthorize;
 import java.util.List;
 
 @Controller
@@ -46,6 +47,7 @@ public class ProductWebController {
      * Trang tạo sản phẩm
      */
     @GetMapping("/create")
+    @PreAuthorize("hasRole('ADMIN')")
     public String showCreateForm(Model model) {
         Product product = new Product();
         model.addAttribute("product", product);
@@ -58,6 +60,7 @@ public class ProductWebController {
      * Tạo sản phẩm mới
      */
     @PostMapping("/create")
+    @PreAuthorize("hasRole('ADMIN')")
     public String createProduct(@Valid @ModelAttribute("product") Product product,
             BindingResult result,
             @RequestParam(name = "categoryId", defaultValue = "0") Long categoryId,
@@ -91,6 +94,7 @@ public class ProductWebController {
      * Trang chỉnh sửa sản phẩm
      */
     @GetMapping("/{id}/edit")
+    @PreAuthorize("hasRole('ADMIN')")
     public String showEditForm(@PathVariable Long id, Model model) {
         Product product = productService.getProductById(id);
         if (product == null) {
@@ -108,6 +112,7 @@ public class ProductWebController {
      * Cập nhật sản phẩm
      */
     @PostMapping("/{id}/update")
+    @PreAuthorize("hasRole('ADMIN')")
     public String updateProduct(@PathVariable Long id,
             @Valid @ModelAttribute("product") Product product,
             BindingResult result,
@@ -142,6 +147,7 @@ public class ProductWebController {
      * Xóa sản phẩm
      */
     @GetMapping("/{id}/delete")
+    @PreAuthorize("hasRole('ADMIN')")
     public String deleteProduct(@PathVariable Long id) {
         Product product = productService.getProductById(id);
         if (product != null) {
