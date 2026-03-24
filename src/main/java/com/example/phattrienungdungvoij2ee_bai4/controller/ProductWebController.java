@@ -11,7 +11,7 @@ import org.springframework.ui.Model;
 import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.security.access.prepost.PreAuthorize;
-import java.util.List;
+import org.springframework.data.domain.Page;
 
 @Controller
 @RequestMapping("/products")
@@ -29,16 +29,32 @@ public class ProductWebController {
     @GetMapping
     public String listProducts(
             @RequestParam(required = false) String name,
+            @RequestParam(required = false) Long categoryId,
+            @RequestParam(defaultValue = "1") int page,
+            @RequestParam(defaultValue = "id") String sortField,
+            @RequestParam(defaultValue = "asc") String sortDir,
             Model model) {
-        List<Product> products;
+        int size = 5;
+        Page<Product> productPage;
 
         if (name != null && !name.isEmpty()) {
-            products = productService.getProductsByName(name);
+            productPage = productService.getProductsByNamePaginated(name, page, size, sortField, sortDir);
+        } else if (categoryId != null && categoryId > 0) {
+            productPage = productService.getProductsByCategoryPaginated(categoryId, page, size, sortField, sortDir);
         } else {
-            products = productService.getAllProducts();
+            productPage = productService.getProductsPaginated(page, size, sortField, sortDir);
         }
 
-        model.addAttribute("products", products);
+        model.addAttribute("products", productPage.getContent());
+        model.addAttribute("currentPage", page);
+        model.addAttribute("totalPages", productPage.getTotalPages());
+        model.addAttribute("totalItems", productPage.getTotalElements());
+        model.addAttribute("sortField", sortField);
+        model.addAttribute("sortDir", sortDir);
+        model.addAttribute("reverseSortDir", sortDir.equals("asc") ? "desc" : "asc");
+        model.addAttribute("searchKeyword", name); // pass keyword if any
+        model.addAttribute("categoryId", categoryId); // pass categoryId to maintain state
+        model.addAttribute("categories", categoryService.getAllCategories()); // for dropdown
         model.addAttribute("title", "Danh sách sản phẩm");
         return "product/products";
     }
@@ -161,9 +177,22 @@ public class ProductWebController {
      * Tìm kiếm sản phẩm
      */
     @GetMapping("/search")
-    public String searchProducts(@RequestParam String name, Model model) {
-        List<Product> products = productService.getProductsByName(name);
-        model.addAttribute("products", products);
+    public String searchProducts(
+            @RequestParam String name,
+            @RequestParam(defaultValue = "1") int page,
+            @RequestParam(defaultValue = "id") String sortField,
+            @RequestParam(defaultValue = "asc") String sortDir,
+            Model model) {
+        int size = 5;
+        Page<Product> productPage = productService.getProductsByNamePaginated(name, page, size, sortField, sortDir);
+        
+        model.addAttribute("products", productPage.getContent());
+        model.addAttribute("currentPage", page);
+        model.addAttribute("totalPages", productPage.getTotalPages());
+        model.addAttribute("totalItems", productPage.getTotalElements());
+        model.addAttribute("sortField", sortField);
+        model.addAttribute("sortDir", sortDir);
+        model.addAttribute("reverseSortDir", sortDir.equals("asc") ? "desc" : "asc");
         model.addAttribute("searchKeyword", name);
         model.addAttribute("title", "Tìm kiếm: " + name);
         return "product/products";

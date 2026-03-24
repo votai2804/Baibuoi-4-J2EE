@@ -114,8 +114,22 @@
                     <li class="nav-item">
                         <a class="nav-link" href="/categories">Danh mục</a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning" href="/cart">
+                            <i class="bi bi-cart3"></i> Giỏ hàng
+                            <span class="badge bg-danger rounded-pill" th:if="${cartCount > 0}" th:text="${cartCount}"></span>
+                        </a>
+                    </li>
                     <li class="nav-item" sec:authorize="hasRole('ADMIN')">
                         <a class="nav-link" href="/products/create">Thêm sản phẩm</a>
+                    </li>
+                    <li class="nav-item" sec:authorize="!isAuthenticated()">
+                        <a class="nav-link" href="/login"><i class="bi bi-box-arrow-in-right"></i> Đăng nhập</a>
+                    </li>
+                    <li class="nav-item" sec:authorize="isAuthenticated()">
+                        <form th:action="@{/logout}" method="post" class="d-inline">
+                            <button type="submit" class="nav-link btn btn-link" style="border: none; background: none;"><i class="bi bi-box-arrow-right"></i> Đăng xuất</button>
+                        </form>
                     </li>
                 </ul>
             </div>
@@ -140,18 +154,34 @@
                 <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
             </div>
 
-            <!-- Search Box -->
-            <div class="row mb-4">
-                <div class="col-md-6">
-                    <form method="get" action="/products" class="d-flex gap-2">
+            <!-- Search Box & Filter -->
+            <div class="row mb-4 align-items-center">
+                <div class="col-md-8 d-flex gap-3">
+                    <!-- Search Form -->
+                    <form method="get" action="/products" class="d-flex gap-2" style="flex: 1;">
                         <input type="hidden" name="search" value="true">
-                        <input type="text" name="name" class="form-control" placeholder="Tìm kiếm sản phẩm..." required>
+                        <input th:if="${sortField != null}" type="hidden" name="sortField" th:value="${sortField}">
+                        <input th:if="${sortDir != null}" type="hidden" name="sortDir" th:value="${sortDir}">
+                        <input type="text" name="name" class="form-control" th:value="${searchKeyword}" placeholder="Tìm kiếm sản phẩm...">
                         <button type="submit" class="btn btn-primary">
                             <i class="bi bi-search"></i> Tìm
                         </button>
                     </form>
+                    
+                    <!-- Category Filter Form -->
+                    <form method="get" action="/products" class="d-flex gap-2">
+                        <input th:if="${sortField != null}" type="hidden" name="sortField" th:value="${sortField}">
+                        <input th:if="${sortDir != null}" type="hidden" name="sortDir" th:value="${sortDir}">
+                        <select name="categoryId" class="form-select" onchange="this.form.submit()">
+                            <option value="">Tất cả danh mục</option>
+                            <option th:each="cat : ${categories}" 
+                                    th:value="${cat.id}" 
+                                    th:text="${cat.name}"
+                                    th:selected="${categoryId != null and categoryId == cat.id}"></option>
+                        </select>
+                    </form>
                 </div>
-                <div class="col-md-6 text-end" sec:authorize="hasRole('ADMIN')">
+                <div class="col-md-4 text-end" sec:authorize="hasRole('ADMIN')">
                     <a href="/products/create" class="btn btn-success">
                         <i class="bi bi-plus-circle"></i> Thêm sản phẩm
                     </a>
@@ -167,14 +197,21 @@
                                 <th>ID</th>
                                 <th>Tên sản phẩm</th>
                                 <th>Hình ảnh</th>
-                                <th>Giá</th>
+                                <th>
+                                    <a th:href="@{/products(page=${currentPage}, sortField='price', sortDir=${sortField == 'price' ? reverseSortDir : 'asc'}, name=${searchKeyword}, categoryId=${categoryId})}" class="text-dark text-decoration-none">
+                                        Giá 
+                                        <i th:if="${sortField == 'price'}" th:class="${sortDir == 'asc' ? 'bi bi-arrow-up' : 'bi bi-arrow-down'}"></i>
+                                        <i th:unless="${sortField == 'price'}" class="bi bi-arrow-down-up text-muted" style="font-size: 0.8rem;"></i>
+                                    </a>
+                                </th>
                                 <th>Danh mục</th>
+                                <th>Mua</th>
                                 <th sec:authorize="hasRole('ADMIN')">Hành động</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr th:if="${#lists.isEmpty(products)}">
-                                <td colspan="6" class="text-center py-4">
+                                <td colspan="7" class="text-center py-4">
                                     <i class="bi bi-inbox" style="font-size: 2rem; color: #ccc;"></i>
                                     <p class="mt-2 text-muted">Không có sản phẩm nào</p>
                                 </td>
@@ -189,6 +226,13 @@
                                 <td th:text="${#numbers.formatDecimal(product.price, 0, 'COMMA', 0, 'POINT')} + ' đ'">
                                 </td>
                                 <td th:text="${product.category != null ? product.category.name : 'N/A'}"></td>
+                                <td>
+                                    <form th:action="@{/cart/add/{id}(id=${product.id})}" method="post" class="d-inline">
+                                        <button type="submit" class="btn btn-sm btn-outline-primary" title="Thêm vào giỏ hàng">
+                                            <i class="bi bi-cart-plus"></i> Thêm
+                                        </button>
+                                    </form>
+                                </td>
                                 <td sec:authorize="hasRole('ADMIN')">
                                     <a th:href="'/products/' + ${product.id} + '/edit'" class="btn btn-sm btn-warning">
                                         <i class="bi bi-pencil"></i> Sửa
@@ -204,20 +248,20 @@
                 </div>
             </div>
 
-            <!-- Pagination (nếu cần) -->
-            <!-- <nav th:if="${totalPages > 1}" aria-label="Page navigation">
+            <!-- Pagination -->
+            <nav th:if="${totalPages > 1}" aria-label="Page navigation">
                 <ul class="pagination justify-content-center mt-4">
-                    <li class="page-item" th:classappend="${currentPage == 1 ? 'disabled' : ''}">
-                        <a class="page-link" th:href="'/products?page=' + ${currentPage - 1}">Previous</a>
+                    <li class="page-item" th:classappend="${currentPage <= 1 ? 'disabled' : ''}">
+                        <a class="page-link" th:href="@{/products(page=${currentPage - 1}, name=${searchKeyword}, categoryId=${categoryId}, sortField=${sortField}, sortDir=${sortDir})}">Previous</a>
                     </li>
                     <li class="page-item" th:each="i : ${#numbers.sequence(1, totalPages)}" th:classappend="${i == currentPage ? 'active' : ''}">
-                        <a class="page-link" th:href="'/products?page=' + ${i}" th:text="${i}"></a>
+                        <a class="page-link" th:href="@{/products(page=${i}, name=${searchKeyword}, categoryId=${categoryId}, sortField=${sortField}, sortDir=${sortDir})}" th:text="${i}"></a>
                     </li>
-                    <li class="page-item" th:classappend="${currentPage == totalPages ? 'disabled' : ''}">
-                        <a class="page-link" th:href="'/products?page=' + ${currentPage + 1}">Next</a>
+                    <li class="page-item" th:classappend="${currentPage >= totalPages ? 'disabled' : ''}">
+                        <a class="page-link" th:href="@{/products(page=${currentPage + 1}, name=${searchKeyword}, categoryId=${categoryId}, sortField=${sortField}, sortDir=${sortDir})}">Next</a>
                     </li>
                 </ul>
-            </nav> -->
+            </nav>
         </div>
     </div>
 

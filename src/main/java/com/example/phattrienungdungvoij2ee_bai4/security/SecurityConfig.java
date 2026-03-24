@@ -23,8 +23,9 @@ public class SecurityConfig {
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http
                 .authorizeHttpRequests(authorize -> authorize
-                        .requestMatchers("/css/**", "/js/**", "/images/**").permitAll() // Allow static resources
+                        .requestMatchers("/", "/products", "/products/search", "/cart", "/cart/**", "/checkout", "/checkout/**", "/css/**", "/js/**", "/images/**").permitAll() // Allow static resources and public pages
                         .anyRequest().authenticated())
+
                 .formLogin(form -> form
                         .permitAll())
                 .logout(logout -> logout
